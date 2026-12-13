@@ -47,15 +47,7 @@ git clone [URL_DO_REPOSITORIO]
 cd [NOME_DO_PROJETO]
 ```
 
-3. Instale as dependências:
-
-```bash
-pip install -r requirements.txt
-```
-
-4. Configure as variáveis de ambiente necessárias, conforme indicado no arquivo `.env.example`.
-
-5. Abra e execute o notebook:
+3. Abra e execute o notebook:
 
 ```bash
 jupyter notebook
