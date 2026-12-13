@@ -20,7 +20,7 @@ O projeto utiliza uma arquitetura RAG (*Retrieval-Augmented Generation*), que co
 
 O fluxo geral funciona da seguinte maneira:
 
-1. **Base de conhecimento:** documentos contendo as regras do futebol são utilizados como fonte de informação.
+1. **Base de conhecimento:** documento contendo as regras do futebol são utilizados como fonte de informação.
 2. **Processamento dos documentos:** o conteúdo é extraído, tratado e dividido em pequenos trechos (*chunks*).
 3. **Vetorização:** os trechos são transformados em representações numéricas (*embeddings*).
 4. **Recuperação de contexto:** quando o usuário faz uma pergunta, o sistema busca os trechos semanticamente mais relevantes.
@@ -29,7 +29,7 @@ O fluxo geral funciona da seguinte maneira:
 
 ## 📚 Fonte de conhecimento
 
-A base de conhecimento utilizada no projeto é composta por documentos relacionados às regras do futebol, tendo como referência materiais da Federação Paulista de Futebol (FPF).
+A base de conhecimento utilizada no projeto é composta pelo documento oficial de regras relacionados às regras do futebol paulista, tendo como referência materiais da Federação Paulista de Futebol (FPF).
 
 A qualidade das respostas está diretamente relacionada à qualidade, abrangência e atualização dos documentos utilizados na construção da base.
 
